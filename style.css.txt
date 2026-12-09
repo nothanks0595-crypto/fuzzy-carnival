@@ -1,0 +1,15 @@
+body {
+	font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+	display: grid;
+	text-align: center;
+	place-content: center;
+	background-color: black;
+	color:rgb(7, 245, 7)
+	
+}
+img {
+	max-width: 50%;
+	height: auto;
+	display: block;
+	margin-inline: auto;
+	}
